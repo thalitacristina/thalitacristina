@@ -1,31 +1,54 @@
 # Olá, eu sou a Thalita! 👋 🇧🇷
 
-🚀 Desenvolvedora de Software em Transição | Estudante de Cibersegurança e Sistemas
+🚀 Estudante de Desenvolvimento de Software | Cibersegurança | Segurança da Informação
 
-Sou uma profissional com sólida bagagem em processos administrativos e de qualidade, atualmente migrando minha carreira para o desenvolvimento de software. Meu foco de estudo está concentrado na criação de aplicações web eficientes, engenharia de software e princípios de cibersegurança para construir soluções digitais seguras.
+Sou uma profissional em transição de carreira para a área de tecnologia, com experiência em processos administrativos e de qualidade. Atualmente, dedico meus estudos ao desenvolvimento de software, programação, desenvolvimento web, redes de computadores e cibersegurança.
 
-💻 Habilidades & Tecnologias:
+Busco oportunidades para aplicar meus conhecimentos, desenvolver novas habilidades e contribuir para a construção de soluções digitais eficientes, seguras e acessíveis.
 
-*   **Desenvolvimento de Software e Web:** HTML5, CSS3, JavaScript (ES6+), TypeScript, Angular.
-*   **Cibersegurança e Infraestrutura:** Documentação de segurança, práticas de linha de comando e ambientes de laboratório.
-*   **Ferramentas e Controle de Versão:** Git, GitHub e VS Code.
-*   **Corporativo e Dados:** SAP, Excel Avançado e ferramentas de produtividade Microsoft 365.
-*   **Soft Skills:** Organização de processos, suporte técnico e pensamento analítico.
+## 💻 Habilidades e Tecnologias
 
-🎓 Formação e Cursos
+- **Programação:** Python, JavaScript e TypeScript.
+- **Desenvolvimento Web:** HTML5, CSS3, Angular, Flexbox, CSS Grid e design responsivo.
+- **Desenvolvimento de Software:** Programação orientada a objetos, funções, testes automatizados com Pytest, manipulação de arquivos CSV e interfaces gráficas com Tkinter.
+- **Cibersegurança:** Segurança da informação, segurança de endpoints, análise de logs, fundamentos de redes, gestão de riscos e LGPD.
+- **Ferramentas:** Git, GitHub e Visual Studio Code.
+- **Corporativo:** SAP, Excel Avançado e Microsoft 365.
+- **Soft Skills:** Pensamento analítico, organização, resolução de problemas, comunicação e aprendizado contínuo.
 
-*   **Graduação em Análise e Desenvolvimento de Sistemas** – Faculdade Vincit (Em andamento)
-*   **Estudos em Cibersegurança** – Programa Mulher Digital (Em andamento)
-*   **Técnico em Administração** – Senac
-*   **Cursos Complementares:** Web Frontend (Udemy) e Certificações pela DIO.
+## 🎓 Formação Acadêmica e Cursos
 
-📫 Vamos nos conectar!
+- **Bachelor of Applied Science – Software Development** | BYU-Pathway Worldwide — Em andamento.
+- **Cibersegurança** | Programa Mulher Digital.
+- **Endpoint Security** | Cisco Networking Academy — Estudos.
+- **Técnico em Administração** | Senac.
+- **Cursos complementares** | Desenvolvimento Web Frontend e tecnologia pela Udemy e DIO.
+
+## 📂 Projetos
+
+### 🔐 CyberLog
+
+Analisador de logs de acesso desenvolvido em Python, com foco em fundamentos de cibersegurança, identificação de falhas de autenticação, análise de dados e testes automatizados com Pytest.
+
+### 🌊 Rafting Website
+
+Desenvolvimento de um site responsivo utilizando HTML e CSS, aplicando conceitos de acessibilidade, organização visual, formulários, Flexbox e CSS Grid.
+
+[Conheça o projeto](https://thalitacristina.github.io/wdd130/wwr/)
+
+## 🌱 Atualmente estudando
+
+- Desenvolvimento de software com Python.
+- Desenvolvimento web e design responsivo.
+- Redes de computadores e cibersegurança.
+- Privacidade e proteção de dados (LGPD).
+- Inglês aplicado à tecnologia.
+
+## 📫 Vamos nos conectar!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thalita-s-santos)
 
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thalita-cristina-silva-dos-santos-909240100)
+> "Transformando conhecimento em soluções e unindo tecnologia, segurança e aprendizado contínuo."
 
-
----
-
-> "Unindo a experiência em processos com a paixão por tecnologia e cibersegurança para construir soluções digitais eficientes e seguras."
